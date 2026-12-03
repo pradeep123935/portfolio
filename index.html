@@ -63,28 +63,50 @@
       </div>
     </section>
     <section id="experience" class="section wrap experience" aria-labelledby="experience-title">
-      <div>
-        <h2 id="experience-title">Experience</h2>
-        <ul class="stack" aria-label="Core technologies">
-          <li>Java</li><li>Spring Boot</li><li>React</li><li>Python</li><li>Kafka</li><li>AWS</li><li>LangGraph</li><li>MCP</li>
-        </ul>
-      </div>
-      <div class="roles">
-        <article>
-          <p class="eyebrow">Feb 2026–present · Phenom</p>
-          <h3>Product Development Engineer II</h3>
-          <p>Building a metadata-driven API platform and Java and Python SDKs backed by gRPC. Designed a distributed MongoDB archival system and built an AI assistant for schema queries.</p>
-        </article>
-        <article>
-          <p class="eyebrow">Mar 2024–Jan 2026 · Phenom</p>
-          <h3>Product Development Engineer I</h3>
-          <p>Built Temporal workflows that cut tenant onboarding from 12 months to 3–4 months. Developed a ClickHouse MCP server that lets engineers query application logs in natural language.</p>
-        </article>
-        <article>
-          <p class="eyebrow">Jun 2022–Mar 2024 · TCS</p>
-          <h3>Software Engineer</h3>
-          <p>Built React checkout interfaces for Croma’s e-commerce platform and Spring Boot APIs for product insurance.</p>
-        </article>
+      <h2 id="experience-title">Experience</h2>
+      <div class="career">
+        <div class="employer">
+          <h3 class="employer-name">Phenom</h3>
+          <div class="roles">
+            <article class="role" aria-labelledby="phenom-ii">
+              <div class="role-header">
+                <h4 id="phenom-ii">Product Development Engineer II</h4>
+                <p class="role-period"><time datetime="2026-02">Feb 2026</time>–present</p>
+              </div>
+              <ul class="role-results">
+                <li>Building a metadata-driven API platform designed for 20 engineering teams, 50+ microservices, and 500+ tenant environments. Designed Java and Python SDKs backed by centralized gRPC services.</li>
+                <li>Designed a distributed MongoDB archival and purge platform that processes terabytes of data using Python, FastAPI, Kafka, and AWS S3.</li>
+                <li>Built an AI assistant that answers schema questions and generates SQL from natural-language requests.</li>
+              </ul>
+            </article>
+            <article class="role" aria-labelledby="phenom-i">
+              <div class="role-header">
+                <h4 id="phenom-i">Product Development Engineer I</h4>
+                <p class="role-period"><time datetime="2024-03">Mar 2024</time>–<time datetime="2026-01">Jan 2026</time></p>
+              </div>
+              <ul class="role-results">
+                <li>Cut tenant onboarding from <strong>12 months to 3–4 months</strong> by building a workflow orchestration platform with Java, Spring Boot, and Temporal.</li>
+                <li>Built a ClickHouse MCP server that lets engineers query application logs in natural language from Cursor and Kiro. It reached approximately <strong>80% developer adoption</strong>.</li>
+                <li>Enabled real-time alerts to scale across Kubernetes pods with Redis Pub/Sub and WebSockets. Reduced initial page load time by <strong>40%</strong> through lazy loading and code splitting.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+        <div class="employer">
+          <h3 class="employer-name">Tata Consultancy Services</h3>
+          <div class="roles">
+            <article class="role" aria-labelledby="tcs-engineer">
+              <div class="role-header">
+                <h4 id="tcs-engineer">Software Engineer</h4>
+                <p class="role-period"><time datetime="2022-06">Jun 2022</time>–<time datetime="2024-03">Mar 2024</time></p>
+              </div>
+              <ul class="role-results">
+                <li>Built React checkout flows for Croma’s e-commerce site, integrated Juspay hosted checkout, and implemented post-payment verification.</li>
+                <li>Developed Spring Boot APIs for product insurance and automated spreadsheet imports into MongoDB, reducing manual upload effort by <strong>70%</strong>.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
     <section id="contact" class="section contact wrap" aria-labelledby="contact-title">

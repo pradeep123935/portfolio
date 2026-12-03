@@ -54,14 +54,18 @@ h3 { font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.15; letter-spacing: -
 .featured { border-color: #8d752d; }
 .project a { color: var(--accent); font-weight: 650; }
 .project > a, .project-links { margin-top: auto; }
-.project p:not(.eyebrow), .roles p:not(.eyebrow) { color: var(--muted); line-height: 1.65; }
-.experience { display: grid; grid-template-columns: 1fr 1.55fr; gap: 2.25rem; }
-.stack { list-style: none; padding: 0; margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
-.stack li { border: 1px solid var(--line); border-radius: 2rem; padding: .35rem .7rem; font-size: .9rem; color: var(--muted); }
-.roles article { padding-left: 1.25rem; border-left: 2px solid var(--line); }
-.roles article + article { margin-top: 2.3rem; }
-.roles article:first-child { border-color: var(--accent); }
-.roles p:last-child { margin-bottom: 0; }
+.project p:not(.eyebrow) { color: var(--muted); line-height: 1.65; }
+.career { margin-top: 2.25rem; border-top: 1px solid var(--line); }
+.employer { display: grid; grid-template-columns: minmax(10rem, .75fr) minmax(0, 2fr); gap: clamp(1rem, 4vw, 3.5rem); padding-block: 2rem; border-bottom: 1px solid var(--line); }
+.employer-name { color: var(--accent); font-size: clamp(1.35rem, 2.5vw, 1.9rem); }
+.role + .role { border-top: 1px solid var(--line); padding-top: 1.5rem; margin-top: 1.5rem; }
+.role-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .4rem 1rem; }
+.role h4 { margin: 0; font-size: clamp(1.15rem, 2vw, 1.45rem); line-height: 1.25; letter-spacing: -.025em; }
+.role-period { color: var(--muted); font-size: .875rem; margin: 0; }
+.role-results { margin: .85rem 0 0; padding-left: 1.15rem; color: var(--muted); line-height: 1.65; }
+.role-results li + li { margin-top: .55rem; }
+.role-results li::marker { color: var(--accent); }
+.role-results strong { color: var(--text); }
 .contact { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between; align-items: center; }
 .footer { border-top: 1px solid var(--line); color: var(--muted); padding-block: 1.5rem; }
 @media (max-width: 55rem) { .projects { grid-template-columns: 1fr 1fr; } .featured { grid-column: 1 / -1; } }
@@ -71,7 +75,7 @@ h3 { font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.15; letter-spacing: -
   .hero { grid-template-columns: 1fr; gap: 1rem; }
   .scene { padding: 1rem 1.75rem 0; }
   .stage { width: min(100%, 17rem); }
-  .experience, .projects { grid-template-columns: 1fr; }
+  .employer, .projects { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
