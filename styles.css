@@ -88,6 +88,17 @@ h3 { font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.15; letter-spacing: -
     @keyframes trace-career { from { transform: scaleY(0); } to { transform: scaleY(1); } }
   }
 }
+.skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
+.skill-group { border: 1px solid var(--line); border-radius: .7rem; padding: clamp(1rem, 2.5vw, 1.65rem); background: var(--panel); }
+.skill-group h3 { font-size: 1.3rem; color: var(--accent); }
+.skill-list { display: flex; flex-wrap: wrap; gap: .45rem; list-style: none; margin: 1rem 0 0; padding: 0; }
+.skill-list li { padding: .3rem .6rem; border: 1px solid var(--line); border-radius: .35rem; color: var(--muted); font-size: .9rem; line-height: 1.4; }
+@media (max-width: 55rem) { .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 34rem) {
+  .skills-grid { grid-template-columns: 1fr; }
+  nav { gap: .65rem; }
+  nav a { font-size: .875rem; }
+}
 .contact { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between; align-items: center; }
 .footer { border-top: 1px solid var(--line); color: var(--muted); padding-block: 1.5rem; }
 @media (max-width: 42rem) {
