@@ -66,6 +66,21 @@ h3 { font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.15; letter-spacing: -
 .role-results li + li { margin-top: .55rem; }
 .role-results li::marker { color: var(--accent); }
 .role-results strong { color: var(--text); }
+.progression { margin: .8rem 0 .35rem; font-weight: 650; }
+.progression span[aria-hidden] { color: var(--accent); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.timeline .role { position: relative; padding-left: 1.6rem; }
+.timeline .role::before { content: ""; position: absolute; left: .1rem; top: .48rem; width: .65rem; height: .65rem; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); z-index: 1; }
+.timeline .role:first-child::before { background: var(--accent); }
+.timeline .role:first-child::after { content: ""; position: absolute; top: .8rem; bottom: -.8rem; left: .37rem; width: 2px; background: var(--accent); transform-origin: top; }
+.timeline .role + .role { border: 0; margin: 0; padding-top: 0; }
+.timeline .role:first-child { padding-bottom: 2rem; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .timeline .role:first-child::after { animation: trace-career linear both; animation-timeline: view(); animation-range: entry 0% entry 95%; }
+    @keyframes trace-career { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+  }
+}
 .contact { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between; align-items: center; }
 .footer { border-top: 1px solid var(--line); color: var(--muted); padding-block: 1.5rem; }
 @media (max-width: 55rem) { .projects { grid-template-columns: 1fr 1fr; } .featured { grid-column: 1 / -1; } }
