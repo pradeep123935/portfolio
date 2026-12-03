@@ -49,9 +49,16 @@ h1 { font-size: clamp(3.5rem, 7.8vw, 7.5rem); letter-spacing: -.085em; font-weig
 .section { padding-block: clamp(3rem, 7vw, 6rem); border-top: 1px solid var(--line); }
 h2 { font-size: clamp(2.5rem, 5vw, 4.5rem); letter-spacing: -.065em; }
 h3 { font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.15; letter-spacing: -.04em; }
-.projects { margin-top: 2rem; display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 1rem; }
+.projects { margin-top: 2rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .project { display: flex; flex-direction: column; padding: clamp(1.1rem, 2.5vw, 2rem); border: 1px solid var(--line); border-radius: .7rem; background: var(--panel); }
-.featured { border-color: #8d752d; }
+.featured { grid-column: 1 / -1; border-color: #8d752d; }
+.project-intro { max-width: 65ch; }
+.service-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin: .5rem 0; }
+.service-grid > div { border-top: 1px solid var(--line); padding-top: .85rem; }
+.service-grid dt { font-weight: 700; }
+.service-grid dd { margin: .35rem 0 0; color: var(--muted); line-height: 1.65; }
+.project p.project-stack { color: var(--text); font-size: .9rem; margin: .4rem 0 1.15rem; }
+.project-verify strong { color: var(--text); }
 .project a { color: var(--accent); font-weight: 650; }
 .project > a, .project-links { margin-top: auto; }
 .project p:not(.eyebrow) { color: var(--muted); line-height: 1.65; }
@@ -83,14 +90,13 @@ h3 { font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.15; letter-spacing: -
 }
 .contact { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between; align-items: center; }
 .footer { border-top: 1px solid var(--line); color: var(--muted); padding-block: 1.5rem; }
-@media (max-width: 55rem) { .projects { grid-template-columns: 1fr 1fr; } .featured { grid-column: 1 / -1; } }
 @media (max-width: 42rem) {
   .wrap { width: calc(100% - 2rem); }
   .header { min-height: 4rem; }
   .hero { grid-template-columns: 1fr; gap: 1rem; }
   .scene { padding: 1rem 1.75rem 0; }
   .stage { width: min(100%, 17rem); }
-  .employer, .projects { grid-template-columns: 1fr; }
+  .employer, .projects, .service-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }

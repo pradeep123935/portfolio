@@ -6,7 +6,7 @@
   <meta name="description" content="Pradeep Polimetla is a full-stack engineer building APIs, distributed systems, and AI developer tools.">
   <meta name="theme-color" content="#141411">
   <title>Pradeep Polimetla | Full-stack engineer</title>
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
   <script src="motion.js" defer></script>
 </head>
 <body>
@@ -14,7 +14,7 @@
   <header class="header wrap">
     <a class="wordmark" href="#" aria-label="Pradeep Polimetla, home">PP<span>.</span></a>
     <nav aria-label="Main navigation">
-      <a href="#work">Work</a>
+      <a href="#work">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -40,25 +40,40 @@
       </figure>
     </section>
     <section id="work" class="section wrap" aria-labelledby="work-title">
-      <h2 id="work-title">Selected work</h2>
+      <h2 id="work-title">Projects</h2>
       <div class="projects">
-        <article class="project featured">
+        <article class="project featured" aria-labelledby="flight-booking-title">
+          <p class="eyebrow">Two-service backend</p>
+          <h3 id="flight-booking-title">Flight booking system</h3>
+          <p class="project-intro">Search flights by route, date, price, and available seats, then create, look up, or cancel a reservation.</p>
+          <dl class="service-grid">
+            <div>
+              <dt>Flights service</dt>
+              <dd>Owns the flight catalog and seat inventory. A database transaction locks the flight row before changing availability, so simultaneous requests cannot book the same last seat.</dd>
+            </div>
+            <div>
+              <dt>Booking service</dt>
+              <dd>Stores a booking intent before calling inventory. Retries with the same idempotency key reuse the booking, and repeated cancellations release seats only once.</dd>
+            </div>
+          </dl>
+          <p class="project-verify"><strong>Integration tested</strong> with MariaDB for competing bookings, duplicate requests, and repeated cancellations.</p>
+          <p class="project-stack">Node.js · Express · Sequelize · mysql2</p>
+          <div class="project-links"><a href="https://github.com/pradeep123935/flights-service">Flights service on GitHub</a><a href="https://github.com/pradeep123935/flights-booking-service">Booking service on GitHub</a></div>
+        </article>
+        <article class="project" aria-labelledby="trayaksh-title">
           <p class="eyebrow">Client website</p>
-          <h3>Trayaksh Home Inspection</h3>
-          <p>A responsive website for a home-inspection business, built with Next.js and React. The enquiry form uses a validated API and stores submissions in PostgreSQL through Prisma.</p>
-          <a href="https://trayakshinspection.in">Visit the website</a>
+          <h3 id="trayaksh-title">Trayaksh Home Inspection</h3>
+          <p>Built a responsive website for a home-inspection business so customers can learn about its services and submit enquiries from any device.</p>
+          <p>The contact form validates submissions, applies an in-memory rate limit, and stores enquiries in Neon PostgreSQL through Prisma.</p>
+          <p class="project-stack">Next.js · React · Prisma · Neon PostgreSQL · Vercel</p>
+          <div class="project-links"><a href="https://trayakshinspection.in">Visit the website</a></div>
         </article>
-        <article class="project">
-          <p class="eyebrow">Backend services</p>
-          <h3>Flight booking</h3>
-          <p>Separate repositories for flight management and booking.</p>
-          <div class="project-links"><a href="https://github.com/pradeep123935/flights-service">Flight service</a><a href="https://github.com/pradeep123935/flights-booking-service">Booking service</a></div>
-        </article>
-        <article class="project">
-          <p class="eyebrow">Side project</p>
-          <h3>Collaborative whiteboard</h3>
-          <p>A shared canvas project for drawing together in the browser.</p>
-          <a href="https://github.com/pradeep123935/Collaborative-whiteboard">View source</a>
+        <article class="project" aria-labelledby="whiteboard-title">
+          <p class="eyebrow">Early-stage prototype</p>
+          <h3 id="whiteboard-title">Collaborative whiteboard</h3>
+          <p>A project for building a shared drawing canvas in the browser. The repository currently contains the Next.js starter for the prototype.</p>
+          <p class="project-stack">Next.js · React · TypeScript · Tailwind CSS</p>
+          <div class="project-links"><a href="https://github.com/pradeep123935/Collaborative-whiteboard">View prototype repository</a></div>
         </article>
       </div>
     </section>
