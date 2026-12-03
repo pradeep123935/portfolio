@@ -6,8 +6,9 @@
   <meta name="description" content="Pradeep Polimetla is a full-stack engineer building APIs, distributed systems, and AI developer tools.">
   <meta name="theme-color" content="#141411">
   <title>Pradeep Polimetla | Full-stack engineer</title>
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
   <script src="motion.js" defer></script>
+  <script src="booking-demo.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -27,7 +28,7 @@
         <h1 id="intro">Pradeep<br><span>Polimetla.</span></h1>
         <p class="intro">I build the systems behind web applications, from distributed APIs and data pipelines to React interfaces and AI tools for developers.</p>
         <div class="actions">
-          <a class="button primary" href="#work">Explore my work</a>
+          <a class="button primary" href="#work">Explore my projects</a>
           <a class="button" href="https://github.com/pradeep123935">GitHub</a>
         </div>
       </div>
@@ -47,6 +48,23 @@
           <p class="eyebrow">Two-service backend</p>
           <h3 id="flight-booking-title">Flight booking system</h3>
           <p class="project-intro">Search flights by route, date, price, and available seats, then create, look up, or cancel a reservation.</p>
+          <section id="booking-demo" class="booking-demo" aria-labelledby="demo-title" hidden>
+            <div class="demo-story">
+              <p class="eyebrow">Interactive simulation</p>
+              <h4 id="demo-title">Two requests. One seat.</h4>
+              <p>Send two booking requests for the last seat on a flight from Hyderabad to Bengaluru.</p>
+              <div class="demo-actions">
+                <button type="button" data-action="race">Run the race</button>
+                <button type="button" data-action="retry" disabled>Retry winner</button>
+                <button type="button" data-action="cancel" disabled>Cancel booking</button>
+              </div>
+            </div>
+            <div class="boarding-pass">
+              <div class="air-route" aria-label="Hyderabad to Bengaluru"><b>HYD</b><span aria-hidden="true">✈</span><b>BLR</b></div>
+              <div class="seat-count"><span>Available seats</span><strong id="seat-count">1</strong></div>
+              <p id="race-result" role="status" aria-live="polite">Ready for requests A and B.</p>
+            </div>
+          </section>
           <dl class="service-grid">
             <div>
               <dt>Flights service</dt>
